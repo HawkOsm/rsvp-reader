@@ -1,11 +1,5 @@
 # RSVP Reader
 
-> **Archived.** This project is no longer maintained. RSVP turned out to be a poor fit for
-> reading whole books, and free open-source readers such as
-> [Readest](https://github.com/readest/readest) cover day-to-day reading better. The code stays
-> here as a finished engineering project and reference. It is read-only and will not receive
-> updates. The last release is 0.3.3.
-
 **A local speed reader.** Words from a document are flashed one at a time at
 a fixed screen position, so your eyes never move across the page. When you
 want to read normally instead, it reflows into a page or shows the real PDF
