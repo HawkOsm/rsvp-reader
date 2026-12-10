@@ -1355,3 +1355,13 @@ gone when the tab closes, and it is never written to `localStorage`. The app loa
 third-party script but Google's own sign-in.
 
 **Rejected:** `localStorage` (the token would outlive the tab and be shared by every tab).
+
+## 2026-12-10: the project is archived
+
+**Decision:** development stops after 0.3.3 and the repository is archived.
+
+**Why:** RSVP is a weak way to read whole books, and Google Play Books covers normal reading
+for its one user. Keeping three platform builds alive was more upkeep than the tool was worth.
+
+**Cost accepted:** no further fixes. Offline OCR of scanned PDFs and sync through the user's own
+Drive have no checked free equivalent.

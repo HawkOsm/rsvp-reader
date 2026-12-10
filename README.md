@@ -1,5 +1,10 @@
 # RSVP Reader
 
+> **Archived.** This project is no longer maintained. RSVP turned out to be a poor fit for
+> reading whole books, and Google Play Books covers my own day-to-day reading. The code stays here
+> as a finished engineering project and reference. It is read-only and will not receive updates.
+> The last release is 0.3.3.
+
 **A local speed reader.** Words from a document are flashed one at a time at
 a fixed screen position, so your eyes never move across the page. When you
 want to read normally instead, it reflows into a page or shows the real PDF
